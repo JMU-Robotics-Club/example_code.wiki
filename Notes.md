@@ -2,6 +2,17 @@ Welcome to the example_code wiki!
 
 # Instructions for connecting to the Turtlebot over the network.
 
+First find the ip address of the robot and the workstation by running:
+
+```
+ifconfig
+```
+in a terminal.  Look through the output to find something that looks like:
+
+```
+ inet addr:134.126.125.115
+```
+
 In a terminal on the robot:
 ```
 export ROS_MASTER_URI=http://IP_OF_TURTLEBOT:11311
