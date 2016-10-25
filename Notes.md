@@ -1,6 +1,6 @@
 Welcome to the example_code wiki!
 
-# Instructions for connecting to the Turtlebot over ssh:
+# Instructions for connecting to the Turtlebot over the network.
 
 In a terminal on the robot:
 ```
